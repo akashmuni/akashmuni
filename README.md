@@ -43,10 +43,11 @@ All projects: [akashmuni.com/work](https://akashmuni.com/work)
 ### Stack
 
 - **Front end:** React, Next.js, TypeScript, React Native (Expo), Vue.js, Tailwind CSS
-- **Back end and data:** Node.js, Fastify, REST APIs, Postgres / Supabase, Drizzle ORM, MySQL, Redis, BullMQ
-- **AI:** Claude API, Gemini, OpenAI and Groq APIs, structured outputs and tool calling, n8n
-- **Hosting:** Vercel, Cloudflare, Linux VPS (nginx, pm2, Docker), GitHub Actions
+- **Back end and data:** Node.js, Fastify, Python (FastAPI), REST APIs, Postgres / Supabase, Prisma, Drizzle ORM, MySQL, Redis, BullMQ
+- **AI:** Claude API, Gemini, OpenAI and Groq APIs, structured outputs and tool calling, vision and speech inputs, n8n
+- **Hosting and testing:** Vercel, Cloudflare, Linux VPS (nginx, pm2, Docker), GitHub Actions, Vitest, Playwright, Testcontainers
 - **Platforms:** Shopify, WordPress / WooCommerce, Webflow, Squarespace
+- **Currently learning:** LLM evals in CI, RAG with pgvector, LLM tracing (Langfuse), MCP servers. Public proof repos land here first.
 
 ### Open to
 
