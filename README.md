@@ -2,7 +2,7 @@
 
 # Akash Muni
 
-**Full-stack developer building web apps, mobile apps and AI features** · React · Next.js · React Native · Node.js · Postgres
+**Full-stack developer: web and mobile apps, with the AI built in** · React · Next.js · React Native · Node.js · Postgres
 
 5+ years · Remote from India · Working with teams in Canada, the US, Australia, the UAE and India
 
@@ -35,6 +35,8 @@ Most of my code lives in private client and employer repositories, so the write-
 | **DMM growth platform** | The agency's internal platform for audits, client reporting, bookings and email | Next.js, Postgres, job queues | [case study](https://akashmuni.com/work/dmm-growth-platform) |
 | **Therapist matcher** | WordPress plugin matching visitors to therapists; 500+ quiz completions | WordPress, PHP, Jest, GitHub Actions | [case study](https://akashmuni.com/work/vc-counselling-therapist-matcher) |
 | **InboxMiner** | Privacy-first Gmail contact extractor that runs in the browser | React, Gmail API, OAuth 2.0 | [live](https://inboxminer.akashmuni.com) · [case study](https://akashmuni.com/work/inboxminer) |
+| **Laser Health Solutions** | New WordPress site for a two-location pain-relief clinic (with the agency team) | WordPress, Elementor, ACF, GA4 | [live](https://laserhealthsolutions.com) · [case study](https://akashmuni.com/work/laser-health-solutions) |
+| **Digital Monk Marketing site** | Audit-led rebuild: 34-item fix programme, mobile PageSpeed 45 to 72 (lab) | WordPress, Elementor Pro, Cloudflare | [live](https://digitalmonkmarketing.com) · [case study](https://akashmuni.com/work/dmm-website) |
 
 All projects: [akashmuni.com/work](https://akashmuni.com/work)
 
