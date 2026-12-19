@@ -2,7 +2,7 @@
 
 # Akash Muni
 
-**Full-stack developer: web and mobile apps, with the AI built in** · React · Next.js · React Native · Node.js · Postgres
+**Full-Stack AI Engineer: web and mobile apps, with the AI built in** · React · Next.js · React Native · Node.js · Postgres
 
 5+ years · Remote from India · Working with teams in Canada, the US, Australia, the UAE and India
 
