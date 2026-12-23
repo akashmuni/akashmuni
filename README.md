@@ -18,7 +18,7 @@
 
 ### Now
 
-Full-Stack Developer at **Digital Monk Marketing** (Calgary agency, remote), Sep 2023 to present. I'm the agency's only developer: all technical work for the agency and its clients, plus its internal tools (a growth platform for audits, reporting and bookings, SEO automation on the Claude API, and a review-funnel platform).
+Full-Stack Developer at **Digital Monk Marketing** (Calgary agency, remote), Sep 2023 to present. I build sites and applications for its clients in Canada and the US, and the growth platform the team uses for client SEO: audits, reports, bookings and a password vault. I also built its SEO automation on the Claude API, and I mentor developers and interns.
 
 Alongside that I build for freelance clients. Most recently **High Impact**, a wellness marketplace for women in Canada: iOS app, API, admin desk and live video classes, built alone from first commit to the App Store.
 
@@ -44,7 +44,7 @@ All projects: [akashmuni.com/work](https://akashmuni.com/work)
 
 - **Front end and mobile:** React, Next.js, TypeScript, React Native (Expo), Flutter, Vue.js, Tailwind CSS
 - **Back end and data:** Node.js, Fastify, Express, Python (FastAPI), REST and GraphQL APIs, Postgres / Supabase, MongoDB, MySQL, Prisma, Drizzle ORM, Redis, BullMQ, Appwrite
-- **AI:** Claude API, Gemini, OpenAI and Groq APIs, structured outputs and tool calling, RAG with pgvector, MCP servers, LLM evals and tracing (Langfuse), Vercel AI SDK
+- **AI:** Claude API, Gemini, OpenAI and Groq APIs, structured outputs and tool calling, retrieval (RAG), MCP servers, LangChain and LangGraph
 - **Automation:** n8n, Zapier, Make
 - **Cloud, hosting and testing:** Vercel, Cloudflare, AWS, Linux VPS (nginx, pm2, Docker), GitHub Actions, Jest, Vitest, Playwright, Testcontainers
 - **Platforms:** Shopify (themes and custom apps), WordPress / WooCommerce, Webflow, Squarespace
